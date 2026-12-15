@@ -31,4 +31,3 @@ I'm a second-year Computer Science student at ESEF, interested in technology, pr
 - French
 - English
 - German
-- 

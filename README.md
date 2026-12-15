@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**briki-coder/briki-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Milouda Briki 👋
 
-Here are some ideas to get you started:
+### Computer Science Student | Future Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a second-year Computer Science student at ESEF, interested in technology, programming, and software development.
+
+### 🎓 About Me
+- 🎓 Second-year Computer Science student at ESEF.
+- 💻 Studying Computer Science fundamentals.
+- 🖥️ Currently studying Operating Systems.
+- 🌱 Continuously developing my technical skills.
+- 🇩🇪 Learning German.
+
+### 📚 My Academic Interests
+- Programming
+- Operating Systems
+- Databases
+- Computer Science
+
+### 🎯 My Goals
+- Improve my programming skills.
+- Build practical projects.
+- Develop a strong technical portfolio.
+- Pursue international career opportunities.
+
+### 🌍 Languages
+- Arabic
+- French
+- English
+- German
+- 
